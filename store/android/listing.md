@@ -89,8 +89,10 @@ You can also play in the browser: zumbibot.jalotosoftware.com.br
 | `screenshots/pt-*.jpg`                             | Capturas de tela do celular (pt-BR), 1920×1080         |
 | `screenshots/en-*.jpg`                             | Phone screenshots (en-US), 1920×1080                   |
 
-Capturas (7 por idioma): menu, equipe de 5 personagens, seleção de personagem, sala online, magia, chefe e robôs.
-Para gerar de novo: `npm run store:shots`. / Screenshots (7 per language): menu, team of 5 characters, character
-select, online room, magic, boss and robots. To regenerate: `npm run store:shots`.
+Capturas (8 por idioma, o máximo da Play): menu, equipe de 5 personagens, seleção de personagem, sala online, loja,
+chefe, robôs e ficha do Zumbi Bot. Para gerar de novo: workflow **Prints das lojas** no GitHub Actions, que roda
+`npm run store:shots`. / Screenshots (8 per language, the Play maximum): menu, team of 5 characters, character
+select, online room, shop, boss, robots and the Zumbi Bot sheet. To regenerate: the **Prints das lojas** workflow in
+GitHub Actions, which runs `npm run store:shots`.
 
 As capturas também servem para tablets de 7" e 10". / The screenshots also work for 7" and 10" tablets.
